@@ -29,7 +29,7 @@ export const getArtworks = async (
 
     const data: any = await response.json();
 
-    // Extract only the required fields
+    // Extracting only the required fields
     const artworks = data.data.map((art: any) => ({
       id:art.id,
       title: art.title,
